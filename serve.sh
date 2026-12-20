@@ -1,1 +1,1 @@
-npx rbxtsc -w & rojo serve
+pnpm exec rbxtsc -w & rojo serve
