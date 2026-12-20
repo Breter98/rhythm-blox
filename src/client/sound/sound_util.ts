@@ -1,10 +1,11 @@
-import { Debris } from "@rbxts/services";
+import { Debris, SoundService } from "@rbxts/services";
 
 import { AssetId } from "client/types/AssetId";
 
 export function create(id: AssetId): Sound {
 	const sound = new Instance("Sound");
 	sound.SoundId = id;
+	sound.Parent = SoundService
 
 	return sound;
 }

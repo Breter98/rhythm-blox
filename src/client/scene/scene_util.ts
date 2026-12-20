@@ -8,7 +8,7 @@ export type SceneName = keyof typeof scenes
 let connection: RBXScriptConnection | undefined = undefined
 let last_scene: SceneName | undefined
 
-export async function switch_to_scene(scene: SceneName) {
+export function switch_to_scene(scene: SceneName) {
 	if (last_scene) {
 		scenes[last_scene].on_scene_end()
 	}

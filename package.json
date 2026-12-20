@@ -33,6 +33,7 @@
     "typescript": "^7.1.2"
   },
   "dependencies": {
+    "@rbxts/object-utils": "^1.0.4",
     "@rbxts/react": "17.3.13-ts.1",
     "@rbxts/react-roblox": "17.3.13-ts.1",
     "@rbxts/services": "^1.6.0"

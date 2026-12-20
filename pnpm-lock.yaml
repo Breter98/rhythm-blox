@@ -185,6 +185,9 @@ importers:
 
   .:
     dependencies:
+      '@rbxts/object-utils':
+        specifier: ^1.0.4
+        version: 1.0.4
       '@rbxts/react':
         specifier: 17.3.13-ts.1
         version: 17.3.13-ts.1
@@ -365,6 +368,9 @@ packages:
 
   '@rbxts/compiler-types@3.0.0-types.0':
     resolution: {integrity: sha512-VGOHJPoL7+56NTatMGqQj3K7xWuzEV+aP4QD5vZiHu+bcff3kiTmtoadaF6NkJrmwfFAvbsd4Dg764ZjWNceag==}
+
+  '@rbxts/object-utils@1.0.4':
+    resolution: {integrity: sha512-dLLhf022ipV+9i910sOE7kl9losKHoon0WgeerHqVMQA5EYsLUsVT2AxhJuhk8MiDn5oJ2GiFofE/LadY9TpJQ==}
 
   '@rbxts/react-roblox@17.3.13-ts.1':
     resolution: {integrity: sha512-mcl6pcZLFe023ikBIn4BdJDRWENqoaNe1rsTzdQlcXrlxqbqQdbjYZ8D1sHl/KGlUertwDl2qJutLf3TBq3FIQ==}
@@ -1302,6 +1308,8 @@ snapshots:
       '@rbxts-js/collections': 1.2.3-ts.1
 
   '@rbxts/compiler-types@3.0.0-types.0': {}
+
+  '@rbxts/object-utils@1.0.4': {}
 
   '@rbxts/react-roblox@17.3.13-ts.1(@rbxts/react@17.3.13-ts.1)':
     dependencies:
