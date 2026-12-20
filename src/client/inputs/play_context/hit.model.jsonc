@@ -1,0 +1,12 @@
+{
+	"className": "InputAction",
+	"children": [
+		{ "name": "keyboard_mouse", "className": "InputBinding",
+			"Properties": { "KeyCode": "Space" }
+	 	},
+		{ "name": "joystick", "className": "InputBinding",
+			"Properties": { "KeyCode": "ButtonA" }
+		},
+		// {"name": "touch", "className": "InputBinding", "UIButton": "MeToLeIce"},
+	],
+}

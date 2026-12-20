@@ -1,0 +1,4 @@
+{
+	"className": "InputContext",
+	"properties": { "Enabled": true, "Priority": 2000, "Sink": false }
+}
