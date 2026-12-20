@@ -31,5 +31,10 @@
     "prettier": "^3.10.3",
     "roblox-ts": "^3.0.0",
     "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "@rbxts/react": "17.3.13-ts.1",
+    "@rbxts/react-roblox": "17.3.13-ts.1",
+    "@rbxts/services": "^1.6.0"
   }
 }
