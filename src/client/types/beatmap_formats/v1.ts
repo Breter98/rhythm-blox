@@ -1,4 +1,4 @@
-type BeatEvent =
+export type BeatEvent =
 	| { at_beat: number; type: "hit"; strength: "hard" | "normal" } | { at_beat: number; type: "stage" | "sound", strength: never };
 
 export type Beatmap = {

@@ -1,7 +1,16 @@
-import { switch_to_scene } from "./scene/scene_util";
-import { create, play } from "./sound/sound_util";
+import { example } from "./beatmaps/example";
+import { judge_hit_against_earliest_note, start_beatmap } from "./chart/chart_util";
 
-switch_to_scene("frogs")
-const sound = create(`rbxassetid://1846088038`)
-print(sound)
-play(sound)
+(async () => {
+	await Promise.delay(3)
+	start_beatmap(example)
+})()
+
+// ts is so goofy but it's the only way to keep the tc happy
+const inputs_folder = script?.Parent?.WaitForChild("inputs") as Folder
+const play_context = inputs_folder?.WaitForChild("play_context") as InputContext
+const hit_action = play_context.WaitForChild("hit") as InputAction
+
+hit_action.Pressed.Connect(() => {
+	print(judge_hit_against_earliest_note())
+})
