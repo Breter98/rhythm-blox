@@ -12,5 +12,7 @@ const play_context = inputs_folder?.WaitForChild("play_context") as InputContext
 const hit_action = play_context.WaitForChild("hit") as InputAction
 
 hit_action.Pressed.Connect(() => {
-	print(judge_hit_against_earliest_note())
+	const [judgement, timing] = judge_hit_against_earliest_note()
+	print(judgement)
+	print(timing)
 })
